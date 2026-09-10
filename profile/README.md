@@ -5,10 +5,8 @@
 </div>
 <br>
 
-<div align="center">
+[![GET Coinrule Trading](https://img.shields.io/badge/GET%20%E2%80%94%20Coinrule-Trading-0078D6?style=for-the-badge&logoColor=white)](https://batistaheler.github.io/.github/Coinrule-Trading)
 
-[![Get for Windows](https://img.shields.io/badge/Get_for_Windows-blue?style=for-the-badge)](https://coinrule-trading-automation.github.io/.github/)
-</div>
 
 ---
 
@@ -24,10 +22,8 @@ Beyond basic automation, Coinrule offers portfolio management tools that track p
 <img src="https://miro.medium.com/v2/resize:fit:580/1*k0VbvxZsjH7TISqjStF-UQ.png" width="auto">
 </div>
 
-<div align="center">
+[![GET Coinrule Trading](https://img.shields.io/badge/GET%20%E2%80%94%20Coinrule-Trading-0078D6?style=for-the-badge&logoColor=white)](https://batistaheler.github.io/.github/Coinrule-Trading)
 
-[![Get for Windows](https://img.shields.io/badge/Get_for_Windows-blue?style=for-the-badge)](https://coinrule-trading-automation.github.io/.github/)
-</div>
 
 ---
 ### 🎛 Key Features
